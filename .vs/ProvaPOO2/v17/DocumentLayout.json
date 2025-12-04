@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|c:\\users\\kauan\\onedrive\\documentos\\poo\\provapoo2\\provapoo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|solutionrelative:provapoo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|c:\\users\\kauan\\onedrive\\documentos\\poo\\provapoo2\\provapoo2\\ordemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|solutionrelative:provapoo2\\ordemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|c:\\users\\kauan\\onedrive\\documentos\\poo\\provapoo2\\provapoo2\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|solutionrelative:provapoo2\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|c:\\users\\kauan\\onedrive\\documentos\\poo\\provapoo2\\provapoo2\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|solutionrelative:provapoo2\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|c:\\users\\kauan\\onedrive\\documentos\\poo\\provapoo2\\provapoo2\\clientepf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|solutionrelative:provapoo2\\clientepf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|c:\\users\\kauan\\onedrive\\documentos\\poo\\provapoo2\\provapoo2\\clientepj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|solutionrelative:provapoo2\\clientepj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|c:\\users\\kauan\\onedrive\\documentos\\poo\\provapoo2\\provapoo2\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|solutionrelative:provapoo2\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|c:\\users\\kauan\\onedrive\\documentos\\poo\\provapoo2\\provapoo2\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B831A595-89BA-43F4-BB9D-96A2F47708E7}|ProvaPOO2\\ProvaPOO2.csproj|solutionrelative:provapoo2\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdemServico.cs",
+              "DocumentMoniker": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\OrdemServico.cs",
+              "RelativeDocumentMoniker": "ProvaPOO2\\OrdemServico.cs",
+              "ToolTip": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\OrdemServico.cs",
+              "RelativeToolTip": "ProvaPOO2\\OrdemServico.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvx8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:44:03.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemServico.cs",
+              "DocumentMoniker": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\ItemServico.cs",
+              "RelativeDocumentMoniker": "ProvaPOO2\\ItemServico.cs",
+              "ToolTip": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\ItemServico.cs",
+              "RelativeToolTip": "ProvaPOO2\\ItemServico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:40:55.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Servico.cs",
+              "DocumentMoniker": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\Servico.cs",
+              "RelativeDocumentMoniker": "ProvaPOO2\\Servico.cs",
+              "ToolTip": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\Servico.cs",
+              "RelativeToolTip": "ProvaPOO2\\Servico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:37:13.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Veiculo.cs",
+              "DocumentMoniker": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\Veiculo.cs",
+              "RelativeDocumentMoniker": "ProvaPOO2\\Veiculo.cs",
+              "ToolTip": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\Veiculo.cs",
+              "RelativeToolTip": "ProvaPOO2\\Veiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:33:34.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientePJ.cs",
+              "DocumentMoniker": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\ClientePJ.cs",
+              "RelativeDocumentMoniker": "ProvaPOO2\\ClientePJ.cs",
+              "ToolTip": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\ClientePJ.cs",
+              "RelativeToolTip": "ProvaPOO2\\ClientePJ.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:31:21.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientePF.cs",
+              "DocumentMoniker": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\ClientePF.cs",
+              "RelativeDocumentMoniker": "ProvaPOO2\\ClientePF.cs",
+              "ToolTip": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\ClientePF.cs",
+              "RelativeToolTip": "ProvaPOO2\\ClientePF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:28:02.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\Cliente.cs",
+              "RelativeDocumentMoniker": "ProvaPOO2\\Cliente.cs",
+              "ToolTip": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\Cliente.cs",
+              "RelativeToolTip": "ProvaPOO2\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:25:45.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\Program.cs",
+              "RelativeDocumentMoniker": "ProvaPOO2\\Program.cs",
+              "ToolTip": "C:\\Users\\kauan\\OneDrive\\Documentos\\POO\\ProvaPOO2\\ProvaPOO2\\Program.cs",
+              "RelativeToolTip": "ProvaPOO2\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:12:54.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
